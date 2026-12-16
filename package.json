@@ -34,7 +34,7 @@
   "devDependencies": {
     "eslint": "^8.45.0",
     "husky": "^8.0.3",
-    "semver": "^7.5.4",
+    "semver": "^7.8.6",
     "typescript": "^5.1.6"
   },
   "packageManager": "pnpm@8.6.0",
